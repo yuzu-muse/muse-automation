@@ -305,6 +305,10 @@ const heroIcon: LucideIcon = Radar;
 
 const relatedLinks = [
   {
+    label: "spaces and widgets",
+    href: "https://yuzu-muse.github.io/muse-sdk/",
+  },
+  {
     label: "memory and goals",
     href: "https://yuzu-muse.github.io/muse-memory/",
   },
@@ -315,10 +319,6 @@ const relatedLinks = [
   {
     label: "trust and safety",
     href: "https://yuzu-muse.github.io/muse-trust/",
-  },
-  {
-    label: "spaces and widgets",
-    href: "https://yuzu-muse.github.io/muse-sdk/",
   },
 ];
 // DATA:END
