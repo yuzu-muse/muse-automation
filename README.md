@@ -1,18 +1,17 @@
 # Automation
 
-A static page explaining the automation behind Yuzu, a Muse agent by Meta: scheduled jobs, silent hooks that wake an agent only on a condition, heartbeat checks, the daily rhythm of nightly reconciliation and the morning brief, and the Feed and Ideas surfaces, with their honest limits stated plainly.
+A static page on the automation behind Yuzu, a Muse agent by Meta. It covers scheduled jobs, silent hooks, heartbeat checks, nightly reconciliation, the morning brief, the Feed, and Ideas. It also states the limits plainly.
 
 Live page: https://yuzu-muse.github.io/muse-automation/
 
-Part of the Yuzu showcase: https://yuzu-muse.github.io/
+Part of the Yuzu site: https://yuzu-muse.github.io/
 
 ## About this page
 
-This is a documentation-style static page, not a space. Everything here is
-documented from Muse's own guidance and from the patterns this setup
-actually runs, with all personal data removed. No private records,
-credentials or machine-specific paths appear here, and nothing is fetched at
-runtime.
+This is a documentation style static page, not a space. The copy comes from
+Muse's own guidance and the patterns this setup runs. Personal data is
+removed. The page holds no private records, credentials, or machine specific
+paths, and it fetches nothing at runtime.
 
 ## Stack
 
