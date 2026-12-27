@@ -2,7 +2,7 @@
 
 A static page on the automation behind Yuzu, a Muse agent by Meta. It covers scheduled jobs, silent hooks, heartbeat checks, nightly reconciliation, the morning brief, the Feed, and Ideas. It also states the limits plainly.
 
-Live page: https://yuzu-muse.github.io/system/muse-automation/
+Live page: https://yuzu-muse.github.io/system/automation/
 
 Part of the Yuzu site: https://yuzu-muse.github.io/
 
@@ -35,7 +35,7 @@ bun run build
 
 ## Deployment
 
-Pushes to `main` run the build workflow in `.github/workflows/build.yml`. Publication is assembled by the `yuzu-muse.github.io` homepage repository, which builds this source and publishes it at https://yuzu-muse.github.io/system/muse-automation/. The Vite base path is `/system/muse-automation/`, matching that URL.
+Pushes to `main` run the build workflow in `.github/workflows/build.yml`. Publication is assembled by the `yuzu-muse.github.io` homepage repository, which builds this source and publishes it at https://yuzu-muse.github.io/system/automation/. The Vite base path is `/system/automation/`, matching that URL.
 
 ## Author
 

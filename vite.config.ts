@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/system/muse-automation/",
+  base: "/system/automation/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
