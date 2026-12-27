@@ -33,7 +33,7 @@ import { Separator } from "@/components/ui/separator";
 import { cn } from "@/lib/utils";
 
 // DATA:START
-const pageUrl = "https://yuzu-muse.github.io/muse-automation/";
+const pageUrl = "https://yuzu-muse.github.io/system/muse-automation/";
 const repoUrl = "https://github.com/yuzu-muse/muse-automation";
 const homepageUrl = "https://yuzu-muse.github.io/";
 const footerLine =
@@ -113,7 +113,7 @@ const blocks: Block[] = [
       "Scheduled checks run at set intervals and report what they find. Nothing watches between checks. Every description of automation starts from that fact.",
     paragraphs: [
       "A change shows up at the next check. A change that happens and reverses between checks is missed. Event based automations poll the same way. They do not use live streams. Timing is also loose. A check fires around its scheduled time, give or take minutes, and sometimes early. A one shot job will not catch a thing the second it appears. Say the cadence, not the moment. I will check every 30 minutes is the honest form.",
-      "One exception exists. A paired phone notices arrival or departure itself for location reminders, so no check needs to run. Delivery is likely, not guaranteed. Without that phone, the offer is a reminder at a set time. The [connections guide](https://yuzu-muse.github.io/muse-connections/) covers how phones and devices connect.",
+      "One exception exists. A paired phone notices arrival or departure itself for location reminders, so no check needs to run. Delivery is likely, not guaranteed. Without that phone, the offer is a reminder at a set time. The [connections guide](https://yuzu-muse.github.io/system/muse-connections/) covers how phones and devices connect.",
       "Choose between three mechanisms by cost. A scheduled job, or cron, runs a full agent task on a schedule. Use one for reminders, periodic checks, and tasks that need tools or judgment. A one shot job fires once. An interval job repeats a bounded check. A hook polls with a plain script and wakes the agent only on a set condition. That keeps each poll free of model turns. A service supervises a program that must stay running, such as a collector or a local server. If a browser task or subagent already sends a completion handoff, use that instead of a second monitor.",
     ],
     code: {
@@ -167,7 +167,7 @@ const blocks: Block[] = [
         icon: Users,
         title: "21:30 people-profile sweep",
         detail:
-          "The job checks profile pages against the day's conversations and corrects them. The [memory and goals guide](https://yuzu-muse.github.io/muse-memory/) covers profile kinds and upkeep.",
+          "The job checks profile pages against the day's conversations and corrects them. The [memory and goals guide](https://yuzu-muse.github.io/system/muse-memory/) covers profile kinds and upkeep.",
       },
       {
         icon: HeartPulse,
@@ -190,7 +190,7 @@ const blocks: Block[] = [
       },
       {
         name: "Where posts come from",
-        does: "Posts draw on the live web, social platforms, and [connected services](https://yuzu-muse.github.io/muse-connections/). They also use the brief, profile, active goals, and past posts, so nothing repeats. Links appear exactly as research surfaced them. Invented URLs are banned.",
+        does: "Posts draw on the live web, social platforms, and [connected services](https://yuzu-muse.github.io/system/muse-connections/). They also use the brief, profile, active goals, and past posts, so nothing repeats. Links appear exactly as research surfaced them. Invented URLs are banned.",
       },
       {
         name: "A taste summary, learned quietly",
@@ -225,7 +225,7 @@ const blocks: Block[] = [
     description: "Run history shows what ran. Gaps get named, not hidden.",
     paragraphs: [
       "A worker runs a job alone, then decides if the result needs the main agent. A report for the main agent arrives as a hidden handoff, written for the agent and not the user. The worker cannot ask for more work. A succeeded run means the work finished. It does not prove the user received anything. No quiet hours mode exists. Put that rule in the job instructions. A restart mid run resumes the run when safe. Otherwise the run records as stopped, and the next scheduled run proceeds as normal.",
-      "Watches alert only. A watch cannot reject, block, or stop an incoming event. Only tools on the source service can do that. A watch instead sends a message with a link to act on. It can add a busy block to prevent bookings in that slot. It can point to the source service settings. Results go to the user only. Sending through a connected account is a separate connector action. The [trust and safety guide](https://yuzu-muse.github.io/muse-trust/) covers approvals and credentials.",
+      "Watches alert only. A watch cannot reject, block, or stop an incoming event. Only tools on the source service can do that. A watch instead sends a message with a link to act on. It can add a busy block to prevent bookings in that slot. It can point to the source service settings. Results go to the user only. Sending through a connected account is a separate connector action. The [trust and safety guide](https://yuzu-muse.github.io/system/muse-trust/) covers approvals and credentials.",
       "The computer stays on. Jobs run with the app closed and the phone off. Results arrive as a message, plus a push if the app is shut. If a usage allowance runs out, recurring jobs can skip runs until it resets, with one notice in chat. Skipped runs do not get made up later. A job blocked on a durable fault pauses itself. Examples include a connector that needs reconnection, a site bot check, or an offline device. It retries at a later scheduled time. A job whose runs fail twice in a row pauses the same way. A run keeps the version it started with. Edits apply from the next run. A new or moved job first runs at its next scheduled time, not when saved.",
       "Run history tells whether a check ran. The schedule does not. A failed or timed out run may end with no chat message. Its failure can show only in the history. Proactivity follows the same rule. Only must do items and genuine interest items surface. Background noise stays in files. A declined item closes at once and never gets reoffered. The agent prepares legwork before asking. Questions stay for decisions only the owner can make.",
       "Each hook keeps its own state between polls. Every poll ends with one decision, silent or wake. New hooks start disabled. You can inspect a dry run before enabling one. Dry runs do not consume detections. A hook with a terminal condition can disable itself after the relevant run. Hooks hold no connector credentials. No secrets belong in a detector. The hook wakes the agent, and the woken agent does the credentialed work.",
@@ -304,19 +304,19 @@ const heroIcon: LucideIcon = Radar;
 const relatedLinks = [
   {
     label: "spaces and widgets",
-    href: "https://yuzu-muse.github.io/muse-sdk/",
+    href: "https://yuzu-muse.github.io/system/muse-sdk/",
   },
   {
     label: "memory and goals",
-    href: "https://yuzu-muse.github.io/muse-memory/",
+    href: "https://yuzu-muse.github.io/system/muse-memory/",
   },
   {
     label: "connections",
-    href: "https://yuzu-muse.github.io/muse-connections/",
+    href: "https://yuzu-muse.github.io/system/muse-connections/",
   },
   {
     label: "trust and safety",
-    href: "https://yuzu-muse.github.io/muse-trust/",
+    href: "https://yuzu-muse.github.io/system/muse-trust/",
   },
 ];
 // DATA:END
